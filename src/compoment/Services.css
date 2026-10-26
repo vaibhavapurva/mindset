@@ -1,0 +1,36 @@
+.main{
+    /* background-color: #0A2E6E; */
+    margin: 0 80px;
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; 
+     /* background-color: #0A2E6E; */
+    border: #0D47A1;
+    border-radius: 30px; 
+}
+
+.hovereffct:hover{
+    border: 2px solid #F97316;
+}
+
+.card{
+    background-color: #ffffff;
+    /* border: 2px solid #ffffff; */
+    border-radius: 30px;
+    text-align: center;
+    margin: 25px;
+    border-radius: 13px;
+    padding: 30px;
+    width: 300px;
+}
+.card-pargrap{
+    /* background-color: #ffffff; */
+    /* border-radius: 13px; */
+    color:#455163;
+}
+
+.card-heading{
+    color: #0D47A1;
+    /* background-color: #ffffff; */
+    /* border-radius: 13px; */
+}

@@ -1,0 +1,59 @@
+.main-technologies{
+    margin: 0px;
+    padding-top:90px;
+    background-color: #0D47A1;
+}
+
+.tech-hero{
+    /* margin-top: 120px; */
+    padding: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tech-hero > h1{
+    font-weight: bolder;
+    font-size: 45px;
+    padding: 20px;
+}
+.tech-hero >p{
+    /* padding: 0px 50px; */
+    font-weight: 300;
+    font-size: 17px;
+    width: 70%;
+    text-align: center;
+}
+
+.tech-section {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #0D47A1;
+    padding: 40px;
+}
+
+.tech-card{
+   background-color: rgba(255, 255, 255, 0.06);
+   border-radius: 30px;
+   padding: 30px;
+   margin: 20px;
+   width: 375px;
+}
+
+.tech-card> h2{
+    color: #F97316;
+    padding-bottom: 10px;
+}
+
+.tech-card >p{
+    padding-bottom: 10px;
+}
+.tech-card> ul >li{
+    padding: 10px ;
+    list-style-type: none;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.tech-card:hover{
+    border: 1px solid #F97316;
+    cursor: pointer;
+}

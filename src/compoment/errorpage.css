@@ -1,0 +1,51 @@
+.main-error{
+      padding-top: 130px;
+     background-color: #0D47A1;
+     padding-bottom: 120px;
+}
+
+.error{
+    width: 60%;
+    text-align: center;
+    margin: auto;
+    /* height: 60%; */
+    border-radius: 20px;
+    background-color: #0A2E6E;
+    padding: 57px;
+    box-shadow: 0px 8px 25px rgba(231, 224, 224, 0.4);
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.error> h1{
+    color: #F97316;
+    font-weight: bolder;
+    font-size: 37px;
+}
+
+.error-code{
+    color: #b9b4b4;
+    font-weight: bolder;
+    font-size: larger;
+    padding-bottom: 10px;
+}
+
+.message{
+    font-weight: 400;
+    font-size: medium;
+}
+
+.quotes{
+    padding-top: 60px;
+}
+.retry-btn{
+    background-color: #F97316;
+    border: transparent;
+    padding: 17px;
+    margin: 20px;
+    border-radius: 13px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

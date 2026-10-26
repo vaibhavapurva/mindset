@@ -1,0 +1,182 @@
+/* ✅ Default Styles (Desktop / Large Screens) */
+.about-section {
+  background-color: #0D47A1;
+  color: aliceblue;
+  padding: 120px 80px 80px;
+}
+
+.dis {
+  width: 60%;
+}
+.ctas{
+    display: flex;
+    height: 50px;
+    margin: 20px;
+    /* justify-content: center; */
+    font-weight: 400;
+    font-size: clamp(14px, 1.5vw, 18px);
+    flex-wrap: wrap; /* buttons wrap on smaller screens */
+}
+
+.title-heading {
+  font-weight: bolder;
+  font-size: 39px;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title-paragrap {
+  color: #FFFFFF;
+}
+
+.explore, .Hire {
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.explore {
+  width: 200px;
+  background-color: #F97316;
+  border: 2px solid #F97316;
+  color: #fff;
+}
+
+.Hire {
+  width: 150px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  color: #FFFFFF;
+  background-color: transparent;
+}
+
+/* ✅ Who We Are Section */
+.who-section {
+  margin-top: 40px;
+  display: flex;
+  gap: 40px;
+  /* flex-wrap: wrap; */
+}
+
+.fisrt {
+  flex: 1;
+  min-width: 40%;
+}
+
+.vision {
+  background-color: #FFFFFF;
+  border-radius: 13px;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+.vision > h1 {
+  color: #0D47A1;
+}
+.vision > p {
+  color: #1a4c96;
+}
+
+/* ✅ Why Choose Us */
+.choose {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.choose-card {
+  background-color: rgba(255, 255, 255, 0.06);
+  border-radius: 20px;
+  padding: 20px;
+  width: 280px;
+  text-align: center;
+}
+.hovereffct:hover{
+    border: 1px solid #F97316;
+}
+
+/* ✅ Data / Stats */
+.data {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  border: 1px solid #ffffff;
+  border-radius: 30px;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* ✅ Panel */
+.panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 90px;
+  text-align: center;
+}
+.panel > h1 {
+  font-weight: bolder;
+}
+.history{
+ background-color: rgba(247, 244, 244, 0.06);
+ padding: 20px;
+ border-radius: 13px;
+}
+
+/* ✅ Responsive Adjustments */
+@media (max-width: 1024px) {
+  .who-section{
+    flex-wrap: wrap;
+  }
+  .about-section {
+    padding: 80px 40px;
+  }
+  .dis {
+    width: 80%;
+  }
+  .title {
+    flex-direction: column;
+    text-align: center;
+  }
+  .image {
+    margin: 20px 0 0 0;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 60px 20px;
+  }
+   .who-section{
+    flex-wrap: wrap;
+  }
+  .dis {
+    width: 100%;
+  }
+  .title-heading {
+    font-size: 28px;
+  }
+  .choose-card {
+    width: 100%;
+  }
+  .data {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .title-heading {
+    font-size: 22px;
+  }
+  .explore, .Hire {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
