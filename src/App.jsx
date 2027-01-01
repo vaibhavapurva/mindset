@@ -4,7 +4,7 @@ import viteLogo from '/vite.svg'
 import './App.css'
 import Header from './compoment/Header'
 import Body from './compoment/Body'
-// import Footer from './compoment/footer'
+import Footer from './compoment/Footer'
 import About from './compoment/About'
 import Contact from './compoment/Contact'
 import {createBrowserRouter,RouterProvider, Outlet, Router} from 'react-router-dom'
@@ -22,7 +22,7 @@ function App() {
         {/* <About/> */}
         {/* <Contact/> */}
         <Outlet/>: 
-       {/* <Footer/> */}
+       <Footer/>
     </>
   )
 }
