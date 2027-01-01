@@ -1,5 +1,5 @@
 import "./Body.css";
-import Footer from "./footer";
+import Footer from "./Footer";
 import ProgramsAndCoursesCard from "./ProgramsAndCoursesCard";
 import Services from "./Services";
 import Technologies from "./Technologies";
