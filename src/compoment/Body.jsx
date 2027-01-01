@@ -1,4 +1,4 @@
-import "./body.css";
+import "./Body.css";
 import Footer from "./footer";
 import ProgramsAndCoursesCard from "./ProgramsAndCoursesCard";
 import Services from "./Services";
