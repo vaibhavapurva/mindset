@@ -22,7 +22,7 @@ function App() {
         {/* <About/> */}
         {/* <Contact/> */}
         <Outlet/>: 
-       <Footer/>
+       {/* <Footer/> */}
     </>
   )
 }
